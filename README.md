@@ -15,9 +15,20 @@ Google Colab'da bajarilgan data analiz (Python, pandas, matplotlib) amaliy mashg
 Daftarlarni Colab'da ochish uchun faylni GitHub'da oching va "Open in Colab" dan foydalaning.
 
 
-## Ustoz topshiriqlari
+## Ustoz topshiriqlari (1–11)
 
-Ustoz (sarvarbek-zafar/TIU_data_analysis) datasetidagi mustaqil topshiriqlar 1–11 bajarilgan.
+Ustoz (sarvarbek-zafar/TIU_data_analysis) `Data_Analysis_namunalar_va_topshiriqlar.ipynb` daftaridagi mustaqil topshiriqlar. Har biri alohida faylda, `topshiriqlar/` papkasida, natijalari bilan ishga tushirilgan. Dataset: `Student_Depression_Dataset.csv`.
 
-- `topshiriqlar_01-11_bajarilgan.ipynb` — 1–11 topshiriqlar yechimi (natijalar bilan ishga tushirilgan)
-- `Student_Depression_Dataset.csv` — topshiriqlar ishlangan dataset (4464 qator)
+| # | Fayl | Mavzu |
+|---|------|-------|
+| 01 | topshiriq_01_tahlil_maqsadi.ipynb | Tahlil maqsadi |
+| 02 | topshiriq_02_ustunlarni_tasniflash.ipynb | Ustunlarni tasniflash |
+| 03 | topshiriq_03_tadqiqot_savollari.ipynb | Tadqiqot savollari |
+| 04 | topshiriq_04_csv_va_numpy.ipynb | CSV yuklash va NumPy massivlari |
+| 05 | topshiriq_05_min_max_ortacha.ipynb | Minimum, maksimum, o'rtacha |
+| 06 | topshiriq_06_boolean_mask.ipynb | Boolean mask |
+| 07 | topshiriq_07_vektorlashgan_10_foiz.ipynb | Vektorlashgan 10% o'sish |
+| 08 | topshiriq_08_dataframe_bilan_tanishish.ipynb | DataFrame bilan tanishish |
+| 09 | topshiriq_09_ustunlarni_tanlash.ipynb | Ustunlarni tanlash |
+| 10 | topshiriq_10_filtrlash_va_saralash.ipynb | Filtrlash va saralash |
+| 11 | topshiriq_11_toifalar_soni.ipynb | Toifalar soni |
